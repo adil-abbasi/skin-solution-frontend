@@ -1,0 +1,236 @@
+@import "tailwindcss";
+
+/* ===========================
+   Google Font
+=========================== */
+
+@import "tailwindcss";
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+    font-family: "Inter", sans-serif;
+    background: #f8fafc;
+}
+
+body {
+    margin: 0;
+}
+
+/* ===========================
+   Global
+=========================== */
+
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #f8fafc;
+    color: #0f172a;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* ===========================
+   Selection
+=========================== */
+
+::selection {
+    background: #2563eb;
+    color: white;
+}
+
+/* ===========================
+   Smooth Transition
+=========================== */
+
+* {
+    transition:
+        background-color .18s ease,
+        border-color .18s ease,
+        color .18s ease,
+        box-shadow .18s ease;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+input,
+textarea,
+select {
+
+    outline: none;
+
+    border: 1px solid #dbe3ee;
+
+    border-radius: 12px;
+
+    padding: 11px 14px;
+
+    background: white;
+
+    width: 100%;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 4px rgba(37,99,235,.10);
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+button {
+    cursor: pointer;
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.app-card {
+
+    background: white;
+
+    border-radius: 20px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow: 0 1px 3px rgba(15,23,42,.05);
+
+}
+
+/* ===========================
+   Tables
+=========================== */
+
+table {
+
+    border-collapse: collapse;
+
+    width: 100%;
+
+}
+
+thead {
+
+    background: #f8fafc;
+
+}
+
+th {
+
+    font-size: .88rem;
+
+    font-weight: 600;
+
+    color: #475569;
+
+}
+
+td {
+
+    color: #334155;
+
+}
+
+/* ===========================
+   Badges
+=========================== */
+
+.badge {
+
+    border-radius: 999px;
+
+    padding: 5px 12px;
+
+    font-size: .75rem;
+
+    font-weight: 600;
+
+}
+
+/* ===========================
+   Fade Animation
+=========================== */
+
+@keyframes fade-in {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+.animate-fade-in {
+
+    animation: fade-in .45s ease;
+
+}
+
+/* ===========================
+   Hover Lift
+=========================== */
+
+.hover-lift {
+
+    transition: .22s;
+
+}
+
+.hover-lift:hover {
+
+    transform: translateY(-2px);
+
+}
